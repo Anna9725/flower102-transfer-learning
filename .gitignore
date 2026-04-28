@@ -1,0 +1,14 @@
+data/
+checkpoints/
+outputs/
+wandb/
+swanlog/
+__pycache__/
+*.pth
+*.pt
+*.zip
+*.tar
+*.tgz
+*.mat
+*.jpg
+*.png
